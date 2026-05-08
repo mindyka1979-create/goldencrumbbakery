@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Golden Crumb Bakery</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-icon">🧁</span>
+        <span class="logo-text">Golden Crumb</span>
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <!-- Mobile menu -->
+    <nav class="mobile-nav" id="mobileNav">
+      <ul>
+        <li><a href="#home" class="mobile-link">Home</a></li>
+        <li><a href="#menu" class="mobile-link">Menu</a></li>
+        <li><a href="#about" class="mobile-link">About</a></li>
+        <li><a href="#contact" class="mobile-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <p class="hero-eyebrow">Baked fresh every morning</p>
+      <h1 class="hero-title">Where Every Bite<br />Feels Like Home</h1>
+      <p class="hero-sub">Handcrafted muffins, breads, and pastries made with love, butter, and a little bit of magic.</p>
+      <div class="hero-buttons">
+        <a href="#menu" class="btn btn-primary">See Our Menu</a>
+        <a href="#about" class="btn btn-outline">Our Story</a>
+      </div>
+    </div>
+    <div class="hero-wave">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#fdf6ec"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ===== TAGLINE STRIP ===== -->
+  <section class="tagline-strip">
+    <div class="container tagline-grid">
+      <div class="tagline-item">
+        <span class="tagline-icon">🌾</span>
+        <p>Stone-ground flours</p>
+      </div>
+      <div class="tagline-item">
+        <span class="tagline-icon">🍌</span>
+        <p>Real ripe bananas</p>
+      </div>
+      <div class="tagline-item">
+        <span class="tagline-icon">🥚</span>
+        <p>Farm-fresh eggs</p>
+      </div>
+      <div class="tagline-item">
+        <span class="tagline-icon">🧈</span>
+        <p>Real creamery butter</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU ===== -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Fresh from the oven</p>
+        <h2 class="section-title">Our Menu</h2>
+        <p class="section-sub">Everything is baked in small batches each morning. Once it's gone, it's gone — so come early!</p>
+      </div>
+
+      <div class="menu-tabs">
+        <button class="tab-btn active" data-tab="muffins">Muffins</button>
+        <button class="tab-btn" data-tab="breads">Breads</button>
+        <button class="tab-btn" data-tab="pastries">Pastries</button>
+      </div>
+
+      <!-- Muffins -->
+      <div class="menu-grid tab-content active" id="muffins">
+        <div class="menu-card">
+          <div class="menu-card-img" style="background-color:#e8a838;">
+            <span class="menu-emoji">🧁</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Banana Nut</h3>
+              <span class="price">$3.50</span>
+            </div>
+            <p>Our signature muffin — ripe banana batter loaded with toasted walnuts and a hint of cinnamon.</p>
+            <span class="badge badge-popular">Fan Favorite</span>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img" style="background-color:#c0622f;">
+            <span class="menu-emoji">🫐</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Wild Blueberry</h3>
+              <span class="price">$3.25</span>
+            </div>
+            <p>Bursting with wild blueberries and topped with a golden brown crumble sugar crust.</p>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img" style="background-color:#b5803a;">
+            <span class="menu-emoji">🍫</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Double Chocolate</h3>
+              <span class="price">$3.75</span>
+            </div>
+            <p>Rich cocoa batter with dark chocolate chips baked right in. Dangerously good warm.</p>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img" style="background-color:#d4a25a;">
+            <span class="menu-emoji">🍑</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Peach Streusel</h3>
+              <span class="price">$3.50</span>
+            </div>
+            <p>Seasonal peaches folded into a tender crumb with a buttery streusel topping.</p>
+            <span class="badge badge-seasonal">Seasonal</span>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img" style="background-color:#c97b3b;">
+            <span class="menu-emoji">🎃</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Pumpkin Spice</h3>
+              <span class="price">$3.50</span>
+            </div>
+            <p>Real pumpkin purée spiced with nutmeg, clove, and cinnamon. A fall classic.</p>
+            <span class="badge badge-seasonal">Seasonal</span>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img" style="background-color:#e2b96e;">
+            <span class="menu-emoji">🍋</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Lemon Poppy Seed</h3>
+              <span class="price">$3.25</span>
+            </div>
+            <p>Bright lemon zest and poppy seeds in a light, fluffy batter with a lemon glaze drizzle.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Breads -->
+      <div class="menu-grid tab-content" id="breads">
+        <div class="menu-card">
+          <div class="menu-card-img" style="background-color:#c8882e;">
+            <span class="menu-emoji">🍞</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Banana Walnut Loaf</h3>
+              <span class="price">$9.00</span>
+            </div>
+            <p>Our beloved banana muffin flavor in a full loaf — perfect for slicing and sharing.</p>
+            <span class="badge badge-popular">Fan Favorite</span>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img" style="background-color:#b06a28;">
+            <span class="menu-emoji">🥖</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Country Sourdough</h3>
+              <span class="price">$8.50</span>
+            </div>
+            <p>Slow-fermented 24-hour sourdough with a crackling crust and open, chewy crumb.</p>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img" style="background-color:#d4a05a;">
+            <span class="menu-emoji">🌿</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Rosemary Focaccia</h3>
+              <span class="price">$7.00</span>
+            </div>
+            <p>Dimpled olive oil focaccia topped with fresh rosemary and flaky sea salt.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pastries -->
+      <div class="menu-grid tab-content" id="pastries">
+        <div class="menu-card">
+          <div class="menu-card-img" style="background-color:#d4883a;">
+            <span class="menu-emoji">🥐</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Butter Croissant</h3>
+              <span class="price">$4.00</span>
+            </div>
+            <p>Laminated with real European butter, baked to a deep golden, shatteringly flaky finish.</p>
+            <span class="badge badge-popular">Fan Favorite</span>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img" style="background-color:#c07030;">
+            <span class="menu-emoji">🍥</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Cinnamon Roll</h3>
+              <span class="price">$4.50</span>
+            </div>
+            <p>Soft, pillowy dough swirled with brown sugar and cinnamon, finished with cream cheese icing.</p>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img" style="background-color:#e0b060;">
+            <span class="menu-emoji">🍮</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Custard Danish</h3>
+              <span class="price">$4.25</span>
+            </div>
+            <p>Flaky pastry cradling a silky vanilla custard, finished with an apricot glaze.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about-section" id="about">
+    <div class="container about-grid">
+      <div class="about-visual">
+        <div class="about-img-frame">
+          <div class="about-img-placeholder">
+            <span>🏡</span>
+            <p>Est. 2009</p>
+          </div>
+        </div>
+        <div class="about-stat-card">
+          <span class="stat-number">15+</span>
+          <span class="stat-label">Years Baking</span>
+        </div>
+      </div>
+      <div class="about-text">
+        <p class="section-eyebrow">Our story</p>
+        <h2 class="section-title">A Bakery Born from Grandma's Kitchen</h2>
+        <p>Golden Crumb started in 2009 when founder <strong>Mae Holloway</strong> began selling her grandmother's banana nut muffins at the local farmers' market. Word spread fast — by the second weekend, she'd sold out before noon.</p>
+        <p>Today we bake out of our cozy storefront on Maple Street, but the recipes haven't changed. We still use stone-ground flours, real ripe bananas, and the same cast-iron pans Mae's grandmother passed down.</p>
+        <p>Every item on our menu is made from scratch, in small batches, every single morning. No preservatives. No shortcuts. Just honest, heartfelt baking.</p>
+        <a href="#contact" class="btn btn-primary">Visit Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Kind words</p>
+        <h2 class="section-title">What Our Regulars Say</h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <p class="testimonial-text">"The banana nut muffin is the best thing I've ever put in my mouth. I drive 20 minutes every Saturday morning just for one."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">JL</div>
+            <div>
+              <strong>Jamie L.</strong>
+              <span>Regular since 2015</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <p class="testimonial-text">"Their sourdough is the real deal — chewy, tangy, and that crust! I've stopped buying bread anywhere else."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">MR</div>
+            <div>
+              <strong>Marcus R.</strong>
+              <span>Regular since 2018</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <p class="testimonial-text">"I ordered a dozen muffins for my office and they were gone in 10 minutes. Now it's a weekly tradition."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">SP</div>
+            <div>
+              <strong>Sofia P.</strong>
+              <span>Regular since 2021</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact-section" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <p class="section-eyebrow">Find us</p>
+        <h2 class="section-title">Come Say Hello</h2>
+        <div class="contact-details">
+          <div class="contact-item">
+            <span class="contact-icon">📍</span>
+            <div>
+              <strong>Address</strong>
+              <p>142 Maple Street, Maplewood, NJ 07040</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">🕐</span>
+            <div>
+              <strong>Hours</strong>
+              <p>Mon – Fri: 7:00 AM – 5:00 PM</p>
+              <p>Sat – Sun: 7:00 AM – 3:00 PM</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">📞</span>
+            <div>
+              <strong>Phone</strong>
+              <p>(973) 555-0182</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">✉️</span>
+            <div>
+              <strong>Email</strong>
+              <p>hello@goldencrumbbakery.com</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form-wrap">
+        <h3>Send Us a Message</h3>
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Mae Holloway" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="mae@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="I'd love to place a custom order..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          <p class="form-success" id="formSuccess">Thanks! We'll be in touch soon. 🧁</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <span class="logo-icon">🧁</span>
+          <span class="logo-text">Golden Crumb</span>
+        </a>
+        <p>Baked fresh every morning on Maple Street. Come hungry.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-hours">
+        <h4>Hours</h4>
+        <p>Mon – Fri: 7 AM – 5 PM</p>
+        <p>Sat – Sun: 7 AM – 3 PM</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Golden Crumb Bakery. Made with 🧈 and love.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Hamburger toggle
+    const hamburger = document.getElementById('hamburger');
+    const mobileNav = document.getElementById('mobileNav');
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('open');
+      mobileNav.classList.toggle('open');
+    });
+    // Close mobile nav on link click
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => {
+        hamburger.classList.remove('open');
+        mobileNav.classList.remove('open');
+      });
+    });
+    // Menu tabs
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const tabContents = document.querySelectorAll('.tab-content');
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        tabBtns.forEach(b => b.classList.remove('active'));
+        tabContents.forEach(c => c.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById(btn.dataset.tab).classList.add('active');
+      });
+    });
+    // Form submit
+    function handleSubmit(e) {
+      e.preventDefault();
+      document.getElementById('formSuccess').style.display = 'block';
+      e.target.reset();
+    }
+    // Sticky header shadow
+    window.addEventListener('scroll', () => {
+      const header = document.querySelector('.site-header');
+      header.classList.toggle('scrolled', window.scrollY > 10);
+    });
+  </script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Golden Crumb Bakery</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-icon">🧁</span>
+        <span class="logo-text">Golden Crumb</span>
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <!-- Mobile menu -->
+    <nav class="mobile-nav" id="mobileNav">
+      <ul>
+        <li><a href="#home" class="mobile-link">Home</a></li>
+        <li><a href="#menu" class="mobile-link">Menu</a></li>
+        <li><a href="#about" class="mobile-link">About</a></li>
+        <li><a href="#contact" class="mobile-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <p class="hero-eyebrow">Baked fresh every morning</p>
+      <h1 class="hero-title">Where Every Bite<br />Feels Like Home</h1>
+      <p class="hero-sub">Handcrafted muffins, breads, and pastries made with love, butter, and a little bit of magic.</p>
+      <div class="hero-buttons">
+        <a href="#menu" class="btn btn-primary">See Our Menu</a>
+        <a href="#about" class="btn btn-outline">Our Story</a>
+      </div>
+    </div>
+    <div class="hero-wave">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#fdf6ec"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ===== TAGLINE STRIP ===== -->
+  <section class="tagline-strip">
+    <div class="container tagline-grid">
+      <div class="tagline-item">
+        <span class="tagline-icon">🌾</span>
+        <p>Stone-ground flours</p>
+      </div>
+      <div class="tagline-item">
+        <span class="tagline-icon">🍌</span>
+        <p>Real ripe bananas</p>
+      </div>
+      <div class="tagline-item">
+        <span class="tagline-icon">🥚</span>
+        <p>Farm-fresh eggs</p>
+      </div>
+      <div class="tagline-item">
+        <span class="tagline-icon">🧈</span>
+        <p>Real creamery butter</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU ===== -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Fresh from the oven</p>
+        <h2 class="section-title">Our Menu</h2>
+        <p class="section-sub">Everything is baked in small batches each morning. Once it's gone, it's gone — so come early!</p>
+      </div>
+
+      <div class="menu-tabs">
+        <button class="tab-btn active" data-tab="muffins">Muffins</button>
+        <button class="tab-btn" data-tab="breads">Breads</button>
+        <button class="tab-btn" data-tab="pastries">Pastries</button>
+      </div>
+
+      <!-- Muffins -->
+      <div class="menu-grid tab-content active" id="muffins">
+        <div class="menu-card">
+          <div class="menu-card-img" style="background-color:#e8a838;">
+            <span class="menu-emoji">🧁</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Banana Nut</h3>
+              <span class="price">$3.50</span>
+            </div>
+            <p>Our signature muffin — ripe banana batter loaded with toasted walnuts and a hint of cinnamon.</p>
+            <span class="badge badge-popular">Fan Favorite</span>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img" style="background-color:#c0622f;">
+            <span class="menu-emoji">🫐</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Wild Blueberry</h3>
+              <span class="price">$3.25</span>
+            </div>
+            <p>Bursting with wild blueberries and topped with a golden brown crumble sugar crust.</p>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img" style="background-color:#b5803a;">
+            <span class="menu-emoji">🍫</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Double Chocolate</h3>
+              <span class="price">$3.75</span>
+            </div>
+            <p>Rich cocoa batter with dark chocolate chips baked right in. Dangerously good warm.</p>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img" style="background-color:#d4a25a;">
+            <span class="menu-emoji">🍑</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Peach Streusel</h3>
+              <span class="price">$3.50</span>
+            </div>
+            <p>Seasonal peaches folded into a tender crumb with a buttery streusel topping.</p>
+            <span class="badge badge-seasonal">Seasonal</span>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img" style="background-color:#c97b3b;">
+            <span class="menu-emoji">🎃</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Pumpkin Spice</h3>
+              <span class="price">$3.50</span>
+            </div>
+            <p>Real pumpkin purée spiced with nutmeg, clove, and cinnamon. A fall classic.</p>
+            <span class="badge badge-seasonal">Seasonal</span>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img" style="background-color:#e2b96e;">
+            <span class="menu-emoji">🍋</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Lemon Poppy Seed</h3>
+              <span class="price">$3.25</span>
+            </div>
+            <p>Bright lemon zest and poppy seeds in a light, fluffy batter with a lemon glaze drizzle.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Breads -->
+      <div class="menu-grid tab-content" id="breads">
+        <div class="menu-card">
+          <div class="menu-card-img" style="background-color:#c8882e;">
+            <span class="menu-emoji">🍞</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Banana Walnut Loaf</h3>
+              <span class="price">$9.00</span>
+            </div>
+            <p>Our beloved banana muffin flavor in a full loaf — perfect for slicing and sharing.</p>
+            <span class="badge badge-popular">Fan Favorite</span>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img" style="background-color:#b06a28;">
+            <span class="menu-emoji">🥖</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Country Sourdough</h3>
+              <span class="price">$8.50</span>
+            </div>
+            <p>Slow-fermented 24-hour sourdough with a crackling crust and open, chewy crumb.</p>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img" style="background-color:#d4a05a;">
+            <span class="menu-emoji">🌿</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Rosemary Focaccia</h3>
+              <span class="price">$7.00</span>
+            </div>
+            <p>Dimpled olive oil focaccia topped with fresh rosemary and flaky sea salt.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pastries -->
+      <div class="menu-grid tab-content" id="pastries">
+        <div class="menu-card">
+          <div class="menu-card-img" style="background-color:#d4883a;">
+            <span class="menu-emoji">🥐</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Butter Croissant</h3>
+              <span class="price">$4.00</span>
+            </div>
+            <p>Laminated with real European butter, baked to a deep golden, shatteringly flaky finish.</p>
+            <span class="badge badge-popular">Fan Favorite</span>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img" style="background-color:#c07030;">
+            <span class="menu-emoji">🍥</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Cinnamon Roll</h3>
+              <span class="price">$4.50</span>
+            </div>
+            <p>Soft, pillowy dough swirled with brown sugar and cinnamon, finished with cream cheese icing.</p>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img" style="background-color:#e0b060;">
+            <span class="menu-emoji">🍮</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Custard Danish</h3>
+              <span class="price">$4.25</span>
+            </div>
+            <p>Flaky pastry cradling a silky vanilla custard, finished with an apricot glaze.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about-section" id="about">
+    <div class="container about-grid">
+      <div class="about-visual">
+        <div class="about-img-frame">
+          <div class="about-img-placeholder">
+            <span>🏡</span>
+            <p>Est. 2009</p>
+          </div>
+        </div>
+        <div class="about-stat-card">
+          <span class="stat-number">15+</span>
+          <span class="stat-label">Years Baking</span>
+        </div>
+      </div>
+      <div class="about-text">
+        <p class="section-eyebrow">Our story</p>
+        <h2 class="section-title">A Bakery Born from Grandma's Kitchen</h2>
+        <p>Golden Crumb started in 2009 when founder <strong>Mae Holloway</strong> began selling her grandmother's banana nut muffins at the local farmers' market. Word spread fast — by the second weekend, she'd sold out before noon.</p>
+        <p>Today we bake out of our cozy storefront on Maple Street, but the recipes haven't changed. We still use stone-ground flours, real ripe bananas, and the same cast-iron pans Mae's grandmother passed down.</p>
+        <p>Every item on our menu is made from scratch, in small batches, every single morning. No preservatives. No shortcuts. Just honest, heartfelt baking.</p>
+        <a href="#contact" class="btn btn-primary">Visit Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Kind words</p>
+        <h2 class="section-title">What Our Regulars Say</h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <p class="testimonial-text">"The banana nut muffin is the best thing I've ever put in my mouth. I drive 20 minutes every Saturday morning just for one."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">JL</div>
+            <div>
+              <strong>Jamie L.</strong>
+              <span>Regular since 2015</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <p class="testimonial-text">"Their sourdough is the real deal — chewy, tangy, and that crust! I've stopped buying bread anywhere else."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">MR</div>
+            <div>
+              <strong>Marcus R.</strong>
+              <span>Regular since 2018</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <p class="testimonial-text">"I ordered a dozen muffins for my office and they were gone in 10 minutes. Now it's a weekly tradition."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">SP</div>
+            <div>
+              <strong>Sofia P.</strong>
+              <span>Regular since 2021</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact-section" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <p class="section-eyebrow">Find us</p>
+        <h2 class="section-title">Come Say Hello</h2>
+        <div class="contact-details">
+          <div class="contact-item">
+            <span class="contact-icon">📍</span>
+            <div>
+              <strong>Address</strong>
+              <p>142 Maple Street, Maplewood, NJ 07040</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">🕐</span>
+            <div>
+              <strong>Hours</strong>
+              <p>Mon – Fri: 7:00 AM – 5:00 PM</p>
+              <p>Sat – Sun: 7:00 AM – 3:00 PM</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">📞</span>
+            <div>
+              <strong>Phone</strong>
+              <p>(973) 555-0182</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">✉️</span>
+            <div>
+              <strong>Email</strong>
+              <p>hello@goldencrumbbakery.com</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form-wrap">
+        <h3>Send Us a Message</h3>
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Mae Holloway" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="mae@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="I'd love to place a custom order..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          <p class="form-success" id="formSuccess">Thanks! We'll be in touch soon. 🧁</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <span class="logo-icon">🧁</span>
+          <span class="logo-text">Golden Crumb</span>
+        </a>
+        <p>Baked fresh every morning on Maple Street. Come hungry.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-hours">
+        <h4>Hours</h4>
+        <p>Mon – Fri: 7 AM – 5 PM</p>
+        <p>Sat – Sun: 7 AM – 3 PM</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Golden Crumb Bakery. Made with 🧈 and love.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Hamburger toggle
+    const hamburger = document.getElementById('hamburger');
+    const mobileNav = document.getElementById('mobileNav');
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('open');
+      mobileNav.classList.toggle('open');
+    });
+    // Close mobile nav on link click
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => {
+        hamburger.classList.remove('open');
+        mobileNav.classList.remove('open');
+      });
+    });
+    // Menu tabs
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const tabContents = document.querySelectorAll('.tab-content');
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        tabBtns.forEach(b => b.classList.remove('active'));
+        tabContents.forEach(c => c.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById(btn.dataset.tab).classList.add('active');
+      });
+    });
+    // Form submit
+    function handleSubmit(e) {
+      e.preventDefault();
+      document.getElementById('formSuccess').style.display = 'block';
+      e.target.reset();
+    }
+    // Sticky header shadow
+    window.addEventListener('scroll', () => {
+      const header = document.querySelector('.site-header');
+      header.classList.toggle('scrolled', window.scrollY > 10);
+    });
+  </script>
+</body>
+</html>
+
+
+
